@@ -33,3 +33,10 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+.kotlin/
